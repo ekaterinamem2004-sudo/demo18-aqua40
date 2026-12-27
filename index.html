@@ -8,8 +8,8 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Мойка по записи на Зерновой">
 <meta property="og:description" content="Выберите удобное время заранее. В запросе укажите, нужен ли уход за салоном или только мойка кузова.">
-<meta property="og:image" content="assets/hero.webp">
-<link rel="preload" as="image" href="assets/hero.webp" fetchpriority="high">
+<meta property="og:image" content="assets/hand-wash.webp">
+<link rel="preload" as="image" href="assets/hand-wash.webp" fetchpriority="high">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect x=%276%27 y=%276%27 width=%2720%27 height=%2720%27 rx=%275%27 fill=%27%23d3dae1%27/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -18,7 +18,12 @@
 :root { --c-canvas: #0c0d0f; --c-surface: #17191c; --c-ink: #f1f2f4; --c-ink-soft: #9ba1a9; --c-accent: #d3dae1; --c-accent-ink: #0c0d0f; --c-accent-deep: #d3dae1; --f-display: "Rubik", "Arial", system-ui, sans-serif; --f-text: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif; --h1k: 1; }
 @media(max-width:600px){.s-bar__brand{min-width:0;font-size:clamp(10px,2.9vw,14px);white-space:normal;overflow-wrap:anywhere}.s-board__title,.s-promises h3{overflow-wrap:anywhere}.s-hero h1{font-size:clamp(22px,6.6vw,36px)}.s-hero__photo{display:block!important;max-width:100%;margin:16px 0}.s-hero__photo img{width:100%;height:auto;max-height:195px;display:block}} .s-lead{opacity:1!important}</style>
 <link rel="stylesheet" href="style-prod.css">
-<style>dialog{max-width:min(88vw,430px);padding:30px;border:0;border-radius:20px;font:18px/1.5 system-ui}dialog::backdrop{background:#0009}dialog h2{font:700 24px system-ui}.s-hero__photo img{object-fit:contain;background:#131d29}.s-hero__photo{border-radius:16px}h1,h2,.s-brand{overflow-wrap:anywhere}</style><style>@media(max-width:370px){.s-hero__text,.s-hero__widget{min-width:0}.s-hero h1{font-size:23px!important}.s-widget__title{font-size:18px!important}}</style></head>
+<style>dialog{max-width:min(88vw,430px);padding:30px;border:0;border-radius:20px;font:18px/1.5 system-ui}dialog::backdrop{background:#0009}dialog h2{font:700 24px system-ui}.s-hero__photo img{object-fit:contain;background:#131d29}.s-hero__photo{border-radius:16px}h1,h2,.s-brand{overflow-wrap:anywhere}</style><style>@media(max-width:370px){.s-hero__text,.s-hero__widget{min-width:0}.s-hero h1{font-size:23px!important}.s-widget__title{font-size:18px!important}}</style><style>
+.s-hero .s-hero__photo{display:block!important;position:relative;overflow:hidden;width:100%;max-width:100%;height:auto;aspect-ratio:1.9;margin:20px 0 0;border:0;border-radius:16px}
+.s-hero .s-hero__photo img{display:block;width:100%;height:100%;max-height:none;object-fit:cover;object-position:50% 60%}
+.s-hero .s-hero__text{display:flex;flex-direction:column;align-items:flex-start}
+.s-hero .s-hero__photo{order:-1;margin:0 0 20px}
+</style></head>
 <body class="s-prod" id="top" data-wa="" data-tg="" data-max="">
 <header class="s-bar" data-s-bar>
   <a class="s-bar__brand" href="#top"><i aria-hidden="true"></i>Aqua40</a>
@@ -35,7 +40,7 @@
       <p class="s-lead">Выберите удобное время заранее. В запросе укажите, нужен ли уход за салоном или только мойка кузова.</p>
       <ul class="s-ticks"><li>Зерновая, 34а</li><li>2ГИС · 5,0 из 5</li><li>По предварительной записи</li></ul>
       
-      <figure class="s-hero__photo"><img class="" src="assets/hero.webp" alt="Иллюстрация автомобиля" loading="lazy" decoding="async"></figure>
+      <figure class="s-hero__photo"><img class="" src="assets/hand-wash.webp" alt="Ручная мойка чёрного автомобиля с пеной" fetchpriority="high" decoding="async"></figure>
     </div>
     <div class="s-hero__widget" id="widget"><form class="s-widget" data-s-booking data-days="6" data-closed="" data-slots="10:00,12:00,14:00,16:00" data-message="Интересует: {услуга}. Удобно {день} в {время}. Подтвердите, пожалуйста, время и стоимость." onsubmit="return false">
       <h2 class="s-widget__title">Желаемое время · демо</h2>
@@ -52,7 +57,7 @@
       <p class="s-send__note" data-s-copied hidden>Текст скопирован – вставьте его в чат.</p>
       
     </form></div>
-    <figure class="s-hero__bg" aria-hidden="true"><img class="" src="assets/hero.webp" alt="Иллюстрация автомобиля" decoding="async" fetchpriority="high"></figure>
+
   </section>
 
   
